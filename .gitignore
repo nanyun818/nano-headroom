@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging & build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing & type checking caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Local CCR vault databases
+.headroom/
+.tmp_test_vault/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.db
